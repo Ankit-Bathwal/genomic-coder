@@ -71,3 +71,7 @@ GC belongs to the context-mixing family, alongside PAQ, lpaq and cmix. The biolo
 ## Status
 
 GC is a research prototype. The file format is not stable, and the encoder and decoder must be built from the same source.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
