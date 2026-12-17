@@ -1,0 +1,4 @@
+genomic
+data/
+__pycache__/
+*.gc

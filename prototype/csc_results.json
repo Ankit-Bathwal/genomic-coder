@@ -1,0 +1,267 @@
+{
+ "data/app.log": {
+  "CSC full": [
+   79146,
+   true,
+   5.1
+  ],
+  "no mutation": [
+   78689,
+   true,
+   4.8
+  ],
+  "no abundance (uniform ids)": [
+   77501,
+   true,
+   5.5
+  ],
+  "no memory tier": [
+   78467,
+   true,
+   4.9
+  ],
+  "no epitope spreading": [
+   79295,
+   true,
+   5.3
+  ],
+  "zlib -9": [
+   70322,
+   true,
+   0
+  ],
+  "bz2 -9": [
+   50732,
+   true,
+   0
+  ],
+  "xz -9e": [
+   57928,
+   true,
+   0
+  ],
+  "zstd -19": [
+   57151,
+   true,
+   0
+  ],
+  "brotli 11": [
+   55229,
+   true,
+   0
+  ],
+  "_size": 400000
+ },
+ "data/events.jsonl": {
+  "CSC full": [
+   41805,
+   true,
+   3.4
+  ],
+  "no mutation": [
+   41447,
+   true,
+   3.2
+  ],
+  "no abundance (uniform ids)": [
+   40720,
+   true,
+   3.4
+  ],
+  "no memory tier": [
+   41522,
+   true,
+   3.3
+  ],
+  "no epitope spreading": [
+   42134,
+   true,
+   3.5
+  ],
+  "zlib -9": [
+   34580,
+   true,
+   0
+  ],
+  "bz2 -9": [
+   23154,
+   true,
+   0
+  ],
+  "xz -9e": [
+   28536,
+   true,
+   0
+  ],
+  "zstd -19": [
+   28311,
+   true,
+   0
+  ],
+  "brotli 11": [
+   27325,
+   true,
+   0
+  ],
+  "_size": 400000
+ },
+ "data/licenses.txt": {
+  "CSC full": [
+   72184,
+   true,
+   4.9
+  ],
+  "no mutation": [
+   72134,
+   true,
+   4.7
+  ],
+  "no abundance (uniform ids)": [
+   71795,
+   true,
+   4.5
+  ],
+  "no memory tier": [
+   71688,
+   true,
+   4.7
+  ],
+  "no epitope spreading": [
+   72505,
+   true,
+   4.7
+  ],
+  "zlib -9": [
+   54920,
+   true,
+   0
+  ],
+  "bz2 -9": [
+   46478,
+   true,
+   0
+  ],
+  "xz -9e": [
+   43556,
+   true,
+   0
+  ],
+  "zstd -19": [
+   44820,
+   true,
+   0
+  ],
+  "brotli 11": [
+   40566,
+   true,
+   0
+  ],
+  "_size": 237320
+ },
+ "data/python_src.py": {
+  "CSC full": [
+   115475,
+   true,
+   6.7
+  ],
+  "no mutation": [
+   115014,
+   true,
+   6.3
+  ],
+  "no abundance (uniform ids)": [
+   113657,
+   true,
+   6.6
+  ],
+  "no memory tier": [
+   114018,
+   true,
+   6.7
+  ],
+  "no epitope spreading": [
+   115478,
+   true,
+   7.2
+  ],
+  "zlib -9": [
+   90673,
+   true,
+   0
+  ],
+  "bz2 -9": [
+   78469,
+   true,
+   0
+  ],
+  "xz -9e": [
+   78296,
+   true,
+   0
+  ],
+  "zstd -19": [
+   80192,
+   true,
+   0
+  ],
+  "brotli 11": [
+   75727,
+   true,
+   0
+  ],
+  "_size": 400000
+ },
+ "data/txn.csv": {
+  "CSC full": [
+   98917,
+   true,
+   10.6
+  ],
+  "no mutation": [
+   98361,
+   true,
+   9.5
+  ],
+  "no abundance (uniform ids)": [
+   97581,
+   true,
+   9.6
+  ],
+  "no memory tier": [
+   98217,
+   true,
+   9.6
+  ],
+  "no epitope spreading": [
+   98999,
+   true,
+   7.8
+  ],
+  "zlib -9": [
+   83655,
+   true,
+   0
+  ],
+  "bz2 -9": [
+   55704,
+   true,
+   0
+  ],
+  "xz -9e": [
+   69436,
+   true,
+   0
+  ],
+  "zstd -19": [
+   71845,
+   true,
+   0
+  ],
+  "brotli 11": [
+   70700,
+   true,
+   0
+  ],
+  "_size": 400000
+ }
+}
